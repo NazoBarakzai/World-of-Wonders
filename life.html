@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life & Biology | World of Wonders</title>
+      <link rel="icon" href="WhatsApp Image 2025-11-19 at 2.39.26 AM.jpeg">
+  <style>
+       header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); }
+  .glow-nav {width: 100%;
+  padding: 10px 15px;
+  height: 80px;;
+display:flex ;
+position: relative;
+align-items: center;
+justify-content: space-between;
+z-index: 1000;}
+
+/* Cards basic style */
+.nav-card {padding: 12px 25px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+    perspective: 800px; 
+    transform-style: preserve-3d;}
+
+/* 3D hover + neon glow */
+.nav-card:hover {transform: rotateX(12deg) rotateY(-12deg) scale(1.05);box-shadow: 
+    0 0 25px #00ffff,0 0 60px #a64dff;  }
+
+/* Extra soft neon border on hover */
+.nav-card::before { content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    background: linear-gradient(45deg, #00ffff, #00ffff);
+    opacity: 0;transition: 0.3s ease;}
+
+.nav-card:hover::before { opacity: 1;
+    filter: blur(12px);}
+.glow-navbar {display: flex;
+    gap: 20px;
+    padding: 18px 25px;}
+
+/* Nav links as cards */
+.nav-card { display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 0 6px #29c7c7;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    transform-style: preserve-3d;}
+
+/* Icon inside nav card */
+.nav-card i { font-size: 18px;
+    transition: 0.35s ease;}
+
+/* Hover → forward 3D pop-out + glow */
+.nav-card:hover {transform: translateZ(20px) scale(1.05);
+    box-shadow:
+        0 10px 20px rgba(0, 255, 255, 0.3),
+        0 20px 40px rgba(0, 255, 255, 0.4);
+    color: #00f5ff;}
+
+/* Icon glow on hover */
+.nav-card:hover i { text-shadow: 0 0 10px #00f5ff, 0 0 20px #00f5ff;}
+
+/* LOGO in card style */
+.logo-card {display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #111;
+    padding: 12px 22px;
+    border-radius: 16px;
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.35s ease;
+    position: relative;
+    box-shadow: 0 0 8px #00eeff33;
+    transform-style: preserve-3d;}
+
+/* Icon inside card */
+.logo-card i {font-size: 24px;
+    transition: 0.35s ease;}
+
+/* Hover: 3D + Glow + Lift */
+.logo-card:hover {transform: translateY(-4px) rotateX(10deg) rotateY(-10deg) scale(1.06);
+    box-shadow: 
+        0 0 12px #00f5ff,
+        0 0 25px #00f5ff,
+        0 0 45px #00f5ff;
+    color: #00f5ff;}
+
+/* Icon glow */
+.logo-card:hover i {text-shadow: 0 0 10px #00f5ff, 0 0 22px #00f5ff;}
+
+/* Outer glow background */
+.logo-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    background: linear-gradient(45deg, #00eaff44, #00f5ff44);
+    opacity: 0;
+    transition: 0.35s ease;}
+
+.logo-card:hover::before { opacity: 1;
+    filter: blur(15px);}
+    body { margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: radial-gradient(circle at top, #020010, #00000d 90%);
+      overflow-x: hidden;}
+ 
+   h1 { font-size: 2.6em;
+      color: #00eaff;
+      text-shadow: 0 0 25px #00eaff, 0 0 45px #a64dff;
+    text-align: center;}
+    .intro { max-width: 850px;
+      margin: 0 auto 50px;
+      text-align: center;
+      color: #ccc;
+      font-size: 1.1em;
+      line-height: 1.6;
+      padding: 0 20px; }
+    .section { max-width: 1000px;
+      margin: 0 auto 80px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+      padding: 0 20px;}
+    .section:nth-child(even) { flex-direction: row-reverse;}
+    .section img { flex: 1 1 350px;
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(0,255,255,0.3);}
+    .text-box { flex: 1 1 400px;
+      background: rgba(255,255,255,0.07);
+      border-radius: 20px;
+      padding: 25px 30px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(0,255,255,0.15);
+      transition: all 0.3s ease;}
+    .text-box:hover {transform: translateY(-8px);
+      box-shadow: 0 0 35px #00eaff, 0 0 55px #a64dff;}
+    .text-box h2 { color: #00ffff;
+      text-shadow: 0 0 15px #00ffff;
+      margin-bottom: 10px;
+      font-size: 1.6em;}
+    .text-box p { color: #ddd;
+      line-height: 1.7;
+      font-size: 1.05em;}
+    .video-container { max-width: 1000px;
+      margin: 0 auto 80px;
+      padding: 0 20px;
+      text-align: center;}
+    .video-container iframe { width: 100%;
+      height: 500px;
+      max-width: 900px;
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 0 30px rgba(0,255,255,0.3);}
+    footer {text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9em;
+      color: #888;}
+    @media (max-width: 800px) {.section {flex-direction: column;}
+      .video-container iframe {
+        height: 300px;}}
+     .glow-button { display: block;
+      width: fit-content;
+      margin: 20px auto 60px;
+      padding: 14px 34px;
+      color: #fff;
+      border-radius: 40px;
+      background: linear-gradient(90deg, #00eaff, #a64dff);
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 0 25px #00ffff;
+      transition: 0.3s; }
+
+    .glow-button:hover {transform: scale(1.05);
+      box-shadow: 0 0 45px #00ffff, 0 0 80px #a64dff;}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-card"> <img src="WhatsApp Image 2025-11-19 at 2.39.26 AM.jpeg" height="100" width="100" class="glow-logo"  alt="logo"></div>
+    <nav>
+   <nav class="glow-navbar">
+    <a href="index.html" class="nav-card"><i class="fas fa-home"></i> Home</a>
+    <a href="Wonders.html" class="nav-card"><i class="fas fa-user" class="active"></i> wonder</a>
+    <a href="science.html" class="nav-card"><i class="fas fa-briefcase"></i> Science doom</a>
+    <a href="life.html" class="nav-card"><i class="fas fa-envelope"></i> Life & Bilogy</a>
+</nav>
+  </header>
+    <h1>💧 Life & Biology</h1>
+  
+  <p class="intro">
+    Dive into cells, DNA and evolution to understand how life grows and survives.  
+    Explore the building blocks of living beings, from the microscopic to the magnificent.
+  </p>
+
+  <!-- Optional video section -->
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/S6LXyzZn5Ls" allowfullscreen></iframe>
+  </div>
+
+  <!-- Section 1: Cells – The Unit of Life -->
+  <div class="section">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.w7CZveAiHVUzWfKCcOU5LgHaEK?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Cell diagram" />
+    <div class="text-box">
+      <h2>🧬 Cells – The Unit of Life</h2>
+      <p>
+        All living organisms are made of cells – the smallest units that can carry out life’s processes.  
+        From single-celled bacteria to complex multicellular humans, the cell is the foundation of biology.  
+        Inside each cell are organelles (like the nucleus, mitochondria, and ribosomes) that perform essential tasks: energy production, genetic storage, and protein manufacturing.
+      </p>
+    </div>
+  </div>
+
+  <!-- Section 2: DNA & Genetic Code -->
+  <div class="section">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.2c7yKT2OHv1hZYt-JaGOZAHaFj?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="DNA double helix" />
+    <div class="text-box">
+      <h2>🧬 DNA & The Genetic Code</h2>
+      <p>
+        Deoxyribonucleic Acid (DNA) carries the instructions for life.  
+        It’s a long molecule structured like a twisted ladder (double helix) containing four bases (A, T, C, and G).  
+        Genes segment this code to build proteins which do most of the work inside cells.  
+        Every cell in your body has roughly the same DNA, yet different cells activate different genes to perform varied functions.
+      </p>
+    </div>
+  </div>
+
+  <!-- Section 3: Evolution – Life Over Time -->
+  <div class="section">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.bGtdQabFpFyUnAIKYhnsrgHaF5?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tree of life evolution" />
+    <div class="text-box">
+      <h2>🌱 Evolution & Adaptation</h2>
+      <p>
+        Evolution is the process by which species change over generations through mutation, natural selection, and adaptation.  
+        Life began more than 3.5 billion years ago as simple cells. Over time these changed, diversified, and formed the incredible range of plants, animals and microorganisms we see today.  
+        Adaptation allows species to survive changing environments and evolve into new forms.
+      </p>
+    </div>
+  </div>
+
+  <!-- Section 4: Cells, DNA & Survival -->
+  <div class="section">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.1cm7cgL-xir1NyhTyF02KgHaHT?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Cell division stem cells" />
+    <div class="text-box">
+      <h2>🔬 From Cells to Organisms</h2>
+      <p>
+        Cells divide and differentiate—meaning they become specialised.  
+        Stem cells can become many different types of cells (like nerve, muscle or blood cells).  
+        Organisms grow and repair tissue through cell division. The genetic code in DNA directs these processes.  
+        Mistakes in division or DNA (mutations) can lead to variation in life or disease.
+      </p>
+    </div>
+  </div>
+
+  <!-- Section 5: Life’s Frontier – Biotechnology & the Future -->
+  <div class="section">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.lNMvvdhze962omDRKzNPnAHaE7?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Biotechnology lab microscope" />
+    <div class="text-box">
+      <h2>🚀 Biotechnology & the Future of Life</h2>
+      <p>
+        Modern biotechnology uses knowledge of cells and DNA to reinvent life: gene editing (CRISPR), synthetic biology, and regenerative medicine.  
+        We are building new life-forms, repairing damaged tissues, and exploring life beyond Earth.  
+        The future of biology is bold and the building blocks are still cells and DNA.
+      </p>
+    </div>
+  </div>
+   <a href="science.html" class="glow-button">← Back to Science doom</a>
+
+  <footer>© 2025 World of Wonders | Life & Biology</footer>
+
+</body>
+</html>
+ 

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Science Dome | World of Wonders</title>
+      <link rel="icon" href="WhatsApp Image 2025-11-19 at 2.39.26 AM.jpeg">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    
+/* Cards basic style */
+.nav-card {padding: 12px 25px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+    perspective: 800px; 
+    transform-style: preserve-3d;}
+
+/* 3D hover + neon glow */
+.nav-card:hover {transform: rotateX(12deg) rotateY(-12deg) scale(1.05);box-shadow: 
+    0 0 25px #00ffff,0 0 60px #a64dff;  }
+
+/* Extra soft neon border on hover */
+.nav-card::before { content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    background: linear-gradient(45deg, #00ffff, #00ffff);
+    opacity: 0;transition: 0.3s ease;}
+
+.nav-card:hover::before { opacity: 1;
+    filter: blur(12px);}
+.glow-navbar {display: flex;
+    gap: 20px;
+    padding: 18px 25px;}
+
+/* Nav links as cards */
+.nav-card { display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 0 6px #29c7c7;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    transform-style: preserve-3d;}
+
+/* Icon inside nav card */
+.nav-card i { font-size: 18px;
+    transition: 0.35s ease;}
+
+/* Hover → forward 3D pop-out + glow */
+.nav-card:hover {transform: translateZ(20px) scale(1.05);
+    box-shadow:
+        0 10px 20px rgba(0, 255, 255, 0.3),
+        0 20px 40px rgba(0, 255, 255, 0.4);
+    color: #00f5ff;}
+
+/* Icon glow on hover */
+.nav-card:hover i { text-shadow: 0 0 10px #00f5ff, 0 0 20px #00f5ff;}
+
+/* LOGO in card style */
+.logo-card {display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #111;
+    padding: 12px 22px;
+    border-radius: 16px;
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.35s ease;
+    position: relative;
+    box-shadow: 0 0 8px #00eeff33;
+    transform-style: preserve-3d;}
+
+/* Icon inside card */
+.logo-card i {font-size: 24px;
+    transition: 0.35s ease;}
+
+/* Hover: 3D + Glow + Lift */
+.logo-card:hover {transform: translateY(-4px) rotateX(10deg) rotateY(-10deg) scale(1.06);
+    box-shadow: 
+        0 0 12px #00f5ff,
+        0 0 25px #00f5ff,
+        0 0 45px #00f5ff;
+    color: #00f5ff;}
+
+/* Icon glow */
+.logo-card:hover i {text-shadow: 0 0 10px #00f5ff, 0 0 22px #00f5ff;}
+
+/* Outer glow background */
+.logo-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    background: linear-gradient(45deg, #00eaff44, #00f5ff44);
+    opacity: 0;
+    transition: 0.35s ease;}
+
+.logo-card:hover::before { opacity: 1;
+    filter: blur(15px);}
+  </style>
+</head>
+<body class="science-page">
+
+  <header>
+   <div class="logo-card"> <img src="WhatsApp Image 2025-11-19 at 2.39.26 AM.jpeg" height="100" width="100" class="glow-logo"  alt="logo"></div>
+    <nav>
+      <nav class="glow-navbar">
+        <nav class="glow-navbar">
+    <a href="index.html" class="nav-card"><i class="fas fa-home"></i> Home</a>
+    <a href="Wonders.html" class="nav-card"><i class="fas fa-user" ></i> wonder</a>
+    <a href="science.html" class="nav-card"><i class="fas fa-user" class="active"></i> science doom</a>
+    </nav>
+  </header>
+
+  <section class="science-hero">
+    <h2>🧬 Welcome to the Science Dome</h2>
+    <p>Explore the magic of discoveries, from atoms to galaxies,  
+       where every idea lights up the future.</p>
+  </section>
+
+  <section class="science-grid">
+    <a href="space.html" class="science-card">
+      <h3>🌌 Space Exploration</h3>
+      <p>Discover stars, galaxies, and black holes, and see how telescopes unveil the universe.</p>
+    </a>
+
+    <a href="energy.html" class="science-card">
+      <h3>⚡ Energy & Forces</h3>
+      <p>Learn how invisible forces like electricity and magnetism power our world.</p>
+    </a>
+
+    <a href="life.html" class="science-card">
+      <h3>💧 Life & Biology</h3>
+      <p>Dive into cells, DNA, and evolution to understand how life grows and survives.</p>
+    </a>
+
+    <a href="futureofscience.html" class="science-card">
+      <h3>🔬 Future Science</h3>
+      <p>See cutting-edge innovations, nanotech, robotics, and experiments shaping tomorrow.</p>
+    </a>
+  </section>
+
+  <div class="back-btn">
+    <a href="Wonders.html" class="glow-button">← Back to Wonders</a>
+  </div>
+
+  <footer>
+    © 2025 World of Wonders | Science Dome
+  </footer>
+
+</body>
+</html>
+

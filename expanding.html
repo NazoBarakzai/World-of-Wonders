@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expanding Cosmos | Endless Universe</title>
+  <link rel="stylesheet" href="style.css">
+      <link rel="icon" href="WhatsApp Image 2025-11-19 at 2.39.26 AM.jpeg">
+  <style>
+       header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); }
+  .glow-nav {width: 100%;
+  padding: 10px 15px;
+  height: 80px;;
+display:flex ;
+position: relative;
+align-items: center;
+justify-content: space-between;
+z-index: 1000;}
+
+/* Cards basic style */
+.nav-card {padding: 12px 25px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+    perspective: 800px; 
+    transform-style: preserve-3d;}
+
+/* 3D hover + neon glow */
+.nav-card:hover {transform: rotateX(12deg) rotateY(-12deg) scale(1.05);box-shadow: 
+    0 0 25px #00ffff,0 0 60px #a64dff;  }
+
+/* Extra soft neon border on hover */
+.nav-card::before { content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    background: linear-gradient(45deg, #00ffff, #00ffff);
+    opacity: 0;transition: 0.3s ease;}
+
+.nav-card:hover::before { opacity: 1;
+    filter: blur(12px);}
+.glow-navbar {display: flex;
+    gap: 20px;
+    padding: 18px 25px;}
+
+/* Nav links as cards */
+.nav-card { display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 0 6px #29c7c7;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    transform-style: preserve-3d;}
+
+/* Icon inside nav card */
+.nav-card i { font-size: 18px;
+    transition: 0.35s ease;}
+
+/* Hover → forward 3D pop-out + glow */
+.nav-card:hover {transform: translateZ(20px) scale(1.05);
+    box-shadow:
+        0 10px 20px rgba(0, 255, 255, 0.3),
+        0 20px 40px rgba(0, 255, 255, 0.4);
+    color: #00f5ff;}
+
+/* Icon glow on hover */
+.nav-card:hover i { text-shadow: 0 0 10px #00f5ff, 0 0 20px #00f5ff;}
+
+/* LOGO in card style */
+.logo-card {display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #111;
+    padding: 12px 22px;
+    border-radius: 16px;
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.35s ease;
+    position: relative;
+    box-shadow: 0 0 8px #00eeff33;
+    transform-style: preserve-3d;}
+
+/* Icon inside card */
+.logo-card i {font-size: 24px;
+    transition: 0.35s ease;}
+
+/* Hover: 3D + Glow + Lift */
+.logo-card:hover {transform: translateY(-4px) rotateX(10deg) rotateY(-10deg) scale(1.06);
+    box-shadow: 
+        0 0 12px #00f5ff,
+        0 0 25px #00f5ff,
+        0 0 45px #00f5ff;
+    color: #00f5ff;}
+
+/* Icon glow */
+.logo-card:hover i {text-shadow: 0 0 10px #00f5ff, 0 0 22px #00f5ff;}
+
+/* Outer glow background */
+.logo-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    background: linear-gradient(45deg, #00eaff44, #00f5ff44);
+    opacity: 0;
+    transition: 0.35s ease;}
+
+.logo-card:hover::before { opacity: 1;
+    filter: blur(15px);}
+    body { background: radial-gradient(circle at center, #010012, #02001a, #060021);
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      overflow-x: hidden;}
+
+
+
+    h1.logo {color: #00ffff;
+      text-shadow: 0 0 25px #00ffff;
+      font-size: 2em;}
+
+    h2 {margin-top: 50px;
+      font-size: 2.5em;
+      color: #fff;
+      text-shadow: 0 0 25px #00eaff;}
+
+    p.intro { color: #cfcfcf;
+      font-size: 1.1em;
+      width: 80%;
+      margin: 10px auto 60px;
+      line-height: 1.6;}
+
+    .fact-section { display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 50px;
+      margin: 40px auto 80px;
+      width: 90%;
+      max-width: 950px;}
+
+    .fact-box {background: rgba(255,255,255,0.08);
+      border-radius: 25px;
+      padding: 25px 30px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 25px rgba(0,255,255,0.3);
+      transition: all 0.6s ease;
+      opacity: 0;
+      transform: translateY(60px);
+      animation: fadeIn 1s ease forwards;
+      text-align: left;}
+
+    .fact-box:nth-child(odd) {align-self: flex-start;
+      margin-left: 5%;
+      animation-delay: 0.3s;}
+
+    .fact-box:nth-child(even) {align-self: flex-end;
+      margin-right: 5%;
+      animation-delay: 0.6s;}
+
+    @keyframes fadeIn { from {opacity: 0; transform: translateY(60px);}
+      to {opacity: 1; transform: translateY(0);}}
+
+    .fact-box h3 { color: #00ffff;
+      margin-bottom: 10px;
+      font-size: 1.5em;
+      text-shadow: 0 0 15px #00ffff;}
+
+    .fact-box p { color: #ddd;
+      font-size: 1rem;
+      line-height: 1.7;}
+
+    .glow-button { display: inline-block;
+      margin: 40px 0;
+      padding: 14px 30px;
+      color: #fff;
+      border-radius: 30px;
+      background: linear-gradient(90deg, #00eaff, #a64dff);
+      box-shadow: 0 0 25px #00ffff;
+      text-decoration: none;
+      transition: 0.3s;}
+
+    .glow-button:hover {box-shadow: 0 0 40px #00ffff, 0 0 60px #a64dff;
+      transform: scale(1.05);}
+  </style>
+</head>
+<body>
+
+  <header>
+  <div class="logo-card"> <img src="WhatsApp Image 2025-11-19 at 2.39.26 AM.jpeg" height="100" width="100" class="glow-logo"  alt="logo"></div>
+     <nav>
+      <nav class="glow-navbar">
+      <a href="index.html"class="nav-card"><i class="fas fa-home"></i>Home</a>
+      <a href="wonders.html"class="nav-card"><i class="fas fa-home"></i>Wonders</a>
+      <a href="science.html"class="nav-card"><i class="fas fa-home"></i>Science Dome</a>
+      <a href="space.html"class="nav-card"><i class="fas fa-home"></i>Space Exploration</a>
+      <a href="universe.html"class="nav-card"><i class="fas fa-home"></i>Endless Universe</a>
+      <a href="expanding.html"class="nav-card"><i class="fas fa-home"></i>expanding cosmos</a>
+    </nav>
+  </header>
+
+  <h2>🌌 Expanding Cosmos</h2>
+  <p class="intro">
+    Discover how the universe is constantly expanding, stretching galaxies farther apart over time.
+  </p>
+
+  <section class="fact-section">
+
+    <div class="fact-box">
+      <h3>🌠 Cosmic Expansion</h3>
+      <p>The universe has been expanding since the Big Bang, about 13.8 billion years ago. Space itself stretches, moving galaxies apart.</p>
+    </div>
+
+    <div class="fact-box">
+      <h3>💫 Hubble's Observation</h3>
+      <p>Astronomer Edwin Hubble discovered that galaxies are moving away from us, showing that the universe is expanding uniformly in all directions.</p>
+    </div>
+
+    <div class="fact-box">
+      <h3>🌍 Dark Energy</h3>
+      <p>The mysterious dark energy accelerates the expansion of the universe, making galaxies move away faster over time.</p>
+    </div>
+
+    <div class="fact-box">
+      <h3>🔭 Observable Universe</h3>
+      <p>Even though the universe is enormous, we can only observe galaxies whose light has had time to reach us — billions of light years away.</p>
+    </div>
+
+    <div class="fact-box">
+      <h3>💫 Future of Expansion</h3>
+      <p>Scientists predict that the universe will continue expanding, possibly forever, creating an ever-growing cosmic horizon.</p>
+    </div>
+
+  </section>
+
+  <a href="universe.html" class="glow-button">← Back to Endless Universe</a>
+
+  <footer>© 2025 World of Wonders | Expanding Cosmos</footer>
+
+</body>
+</html>

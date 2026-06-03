@@ -1,0 +1,263 @@
+<!-- creative-games.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Games | Game Arena</title>
+    <link rel="icon" href="WhatsApp Image 2025-11-19 at 2.39.26 AM.jpeg">
+
+<style>
+   header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); }
+  .glow-nav {width: 100%;
+  padding: 10px 15px;
+  height: 80px;;
+display:flex ;
+position: relative;
+align-items: center;
+justify-content: space-between;
+z-index: 1000;}
+
+/* Cards basic style */
+.nav-card {padding: 12px 25px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+    perspective: 800px; 
+    transform-style: preserve-3d;}
+
+/* 3D hover + neon glow */
+.nav-card:hover {transform: rotateX(12deg) rotateY(-12deg) scale(1.05);box-shadow: 
+    0 0 25px #ffd900 #ff5500;  }
+
+/* Extra soft neon border on hover */
+.nav-card::before { content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    background: linear-gradient(45deg, #ffd900, #ffd900);
+    opacity: 0;transition: 0.3s ease;}
+
+.nav-card:hover::before { opacity: 1;
+    filter: blur(12px);}
+.glow-navbar {display: flex;
+    gap: 20px;
+    padding: 18px 25px;}
+
+/* Nav links as cards */
+.nav-card { display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 0 6px #ffd900;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    transform-style: preserve-3d;}
+
+/* Icon inside nav card */
+.nav-card i { font-size: 18px;
+    transition: 0.35s ease;}
+
+/* Hover → forward 3D pop-out + glow */
+.nav-card:hover {transform: translateZ(20px) scale(1.05);
+    box-shadow:
+        0 10px 20px #ff5500,
+        0 20px 40px #ffd900;
+    color: #ffffff;}
+
+/* Icon glow on hover */
+.nav-card:hover i { text-shadow: 0 0 10px #191b1b, 0 0 20px #191b1b;}
+
+/* LOGO in card style */
+.logo-card {display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #111;
+    padding: 12px 22px;
+    border-radius: 16px;
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.35s ease;
+    position: relative;
+    box-shadow: 0 0 45px #ffd900, 0 0 80px #ca7310;
+    transform-style: preserve-3d;}
+
+/* Icon inside card */
+.logo-card i {font-size: 24px;
+    transition: 0.35s ease;}
+
+/* Hover: 3D + Glow + Lift */
+.logo-card:hover {transform: translateY(-4px) rotateX(10deg) rotateY(-10deg) scale(1.06);
+    box-shadow: 
+        0 0 12px #ff5500,
+        0 0 25px #ffd900,
+        0 0 45px #ffdd90;
+    color: #ffffff;}
+
+/* Icon glow */
+.logo-card:hover i {text-shadow: 0 0 10px #ff5500, 0 0 22px #ffd900;}
+
+/* Outer glow background */
+.logo-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    background: linear-gradient(45deg, #ffd9004b, #ff550041);
+    opacity: 0;
+    transition: 0.35s ease;}
+
+.logo-card:hover::before { opacity: 1;
+    filter: blur(15px);}
+:root {
+  --bg1: #01010a;
+  --bg2: #000018;
+  --accent1: #ffdd00;
+  --accent2: #ff5500;
+  --glass: rgba(255,255,255,0.05);
+  --radius: 20px;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body { font-family:'Poppins',sans-serif;
+  background: radial-gradient(circle at 25% 25%, var(--bg1), var(--bg2) 85%);
+  color:#fff;
+  min-height:100vh;
+  overflow-x:hidden;}
+
+
+
+ h1 { font-size:2.5rem;
+  color: var(--accent1);
+  text-shadow:0 0 25px rgba(255,221,0,0.3);
+text-align: center;}
+
+ p {font-size:1.1rem;
+  max-width:800px;
+  margin:10px auto;
+  color:#bbb;
+text-align: center;}
+
+section { max-width:1000px;
+  margin:60px auto;
+  padding:0 20px;}
+
+section h2 {color: var(--accent2);
+  font-size:1.8rem;
+  text-align:center;
+  margin-bottom: 30px;
+  text-shadow:0 0 10px rgba(255,85,0,0.2);}
+
+.info-grid { display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;}
+
+.info-card { background: var(--glass);
+  border-radius: var(--radius);
+  padding:20px;
+  box-shadow:0 6px 30px rgba(0,0,0,0.5);
+  border:1px solid rgba(255,255,255,0.08);
+  backdrop-filter:blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display:flex;
+  flex-direction:column;}
+
+.info-card:hover { transform: translateY(-6px);
+  box-shadow:0 0 50px rgba(255,221,0,0.25);}
+
+.info-card img { width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:14px;
+  margin-bottom:15px;}
+
+.info-card h3 {color: var(--accent1);
+  margin-bottom:8px;
+  font-size:1.2rem;}
+
+.info-card p {margin:0;
+  color:#e8e8e8;
+  font-size:0.98rem;
+  flex-grow:1;}
+
+.glow-btn { margin-top:15px;
+  align-self:center;
+  text-decoration:none;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #000;
+  padding: 10px 26px;
+  border-radius:30px;
+  font-weight:600;
+  transition:0.3s ease;
+  box-shadow:0 0 25px rgba(255,221,0,0.2);}
+
+.glow-btn:hover { transform: scale(1.05);
+  box-shadow:0 0 40px rgba(255,221,0,0.35);}
+
+footer { text-align:center;
+  color:#999;
+  padding:50px 20px 80px;
+  font-size:0.9rem;}
+</style>
+</head>
+<body>
+</head>
+  <header>
+    <div class="logo-card"> <img src="WhatsApp Image 2025-11-19 at 2.39.26 AM.jpeg" height="100" width="100" class="glow-logo"  alt="logo"></div>
+    <nav>
+   <nav class="glow-navbar">
+    <a href="index.html" class="nav-card"><i class="fas fa-home"></i> Home</a>
+    <a href="Wonders.html" class="nav-card"><i class="fas fa-user" ></i> wonder</a>
+        <a href="game-arena.html" class="nav-card"><i class="fas fa-briefcase"></i> Game arena</a>
+    <a href="creative-games.html" class="nav-card"><i class="fas fa-briefcase"class="active"></i> Creative games</a>
+ 
+</nav>
+  </header>
+
+ <h1>🎮 Creative Games</h1>
+  <p>Enter a world of unique interactive games that challenge creativity, problem-solving, and imagination. Play, learn, and explore!</p>
+<section>
+  <h2>Unique Interactive Games</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <img src="https://th.bing.com/th?id=OIF.xLGxBopQ2nigTr2b%2fkx15Q&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Puzzle Adventure">
+      <h3>Puzzle Adventure</h3>
+      <p>Challenge your mind with immersive puzzles and quests. Solve mysteries, unlock levels, and explore hidden worlds using logic and creativity.</p>
+      <a href="https://poki.com/en/puzzle?msockid=1dc96e32985d62e9346e784b9c5d6cde" target="_blank" class="glow-btn">Play Now</a>
+    </div>
+
+    <div class="info-card">
+      <img src="https://external-preview.redd.it/W0M-0x0M41-aQEseGOkbAUnOORT1eqkkT-PuoRGT0fQ.jpg?auto=webp&s=0b663c8cfc9237661f58a4b9f07cdb4b5058f7cb" alt="Creative Sandbox">
+      <h3>Creative Sandbox</h3>
+      <p>Design your own worlds with unlimited tools. Build structures, craft stories, and create interactive experiences while experimenting freely.</p>
+      <a href=https://www.eveonline.com/ target="_blank" class="glow-btn">Play Now</a>
+    </div>
+
+    <div class="info-card">
+      <img src="https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=1200&q=80" alt="Strategy Challenge">
+      <h3>Strategy Challenge</h3>
+      <p>Test your planning and decision-making. Manage resources, lead virtual teams, and overcome challenges to achieve victory in dynamic game scenarios.</p>
+      <a href="strategy challenge.html" target="_blank" class="glow-btn">Play Now</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 World of Wonders | Creative Games
+</footer>
+
+</body>
+</html>

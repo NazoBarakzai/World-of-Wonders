@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Future of Space | World of Wonders</title>
+      <link rel="icon" href="WhatsApp Image 2025-11-19 at 2.39.26 AM.jpeg">
+  <link rel="stylesheet" href="style.css">
+  <style>
+       header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); }
+  .glow-nav {width: 100%;
+  padding: 10px 15px;
+  height: 80px;;
+display:flex ;
+position: relative;
+align-items: center;
+justify-content: space-between;
+z-index: 1000;}
+
+/* Cards basic style */
+.nav-card {padding: 12px 25px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+    perspective: 800px; 
+    transform-style: preserve-3d;}
+
+/* 3D hover + neon glow */
+.nav-card:hover {transform: rotateX(12deg) rotateY(-12deg) scale(1.05);box-shadow: 
+    0 0 25px #00ffff,0 0 60px #a64dff;  }
+
+/* Extra soft neon border on hover */
+.nav-card::before { content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    background: linear-gradient(45deg, #00ffff, #00ffff);
+    opacity: 0;transition: 0.3s ease;}
+
+.nav-card:hover::before { opacity: 1;
+    filter: blur(12px);}
+.glow-navbar {display: flex;
+    gap: 20px;
+    padding: 18px 25px;}
+
+/* Nav links as cards */
+.nav-card { display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 0 6px #29c7c7;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    transform-style: preserve-3d;}
+
+/* Icon inside nav card */
+.nav-card i { font-size: 18px;
+    transition: 0.35s ease;}
+
+/* Hover → forward 3D pop-out + glow */
+.nav-card:hover {transform: translateZ(20px) scale(1.05);
+    box-shadow:
+        0 10px 20px rgba(0, 255, 255, 0.3),
+        0 20px 40px rgba(0, 255, 255, 0.4);
+    color: #00f5ff;}
+
+/* Icon glow on hover */
+.nav-card:hover i { text-shadow: 0 0 10px #00f5ff, 0 0 20px #00f5ff;}
+
+/* LOGO in card style */
+.logo-card {display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #111;
+    padding: 12px 22px;
+    border-radius: 16px;
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.35s ease;
+    position: relative;
+    box-shadow: 0 0 8px #00eeff33;
+    transform-style: preserve-3d;}
+
+/* Icon inside card */
+.logo-card i {font-size: 24px;
+    transition: 0.35s ease;}
+
+/* Hover: 3D + Glow + Lift */
+.logo-card:hover {transform: translateY(-4px) rotateX(10deg) rotateY(-10deg) scale(1.06);
+    box-shadow: 
+        0 0 12px #00f5ff,
+        0 0 25px #00f5ff,
+        0 0 45px #00f5ff;
+    color: #00f5ff;}
+
+/* Icon glow */
+.logo-card:hover i {text-shadow: 0 0 10px #00f5ff, 0 0 22px #00f5ff;}
+
+/* Outer glow background */
+.logo-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    background: linear-gradient(45deg, #00eaff44, #00f5ff44);
+    opacity: 0;
+    transition: 0.35s ease;}
+
+.logo-card:hover::before { opacity: 1;
+    filter: blur(15px);}
+    body { margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: radial-gradient(circle at top, #030014, #000010 80%);
+      color: #fff;
+      overflow-x: hidden;}
+
+     h1 {font-size: 2.6em;
+      color: #00eaff;
+      text-shadow: 0 0 25px #00eaff, 0 0 45px #a64dff;
+    text-align: center;}
+
+    .intro { text-align: center;
+      max-width: 850px;
+      margin: 0 auto 50px;
+      color: #ccc;
+      font-size: 1.1em;
+      line-height: 1.6;}
+
+    .section { max-width: 1000px;
+      margin: 0 auto 80px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+      padding: 0 20px;}
+
+    .section:nth-child(even) { flex-direction: row-reverse;}
+
+    .section img {flex: 1 1 350px;
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);}
+
+    .text-box { flex: 1 1 400px; background: rgba(255, 255, 255, 0.07);
+      border-radius: 20px;
+      padding: 25px 30px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.15);
+      transition: all 0.3s ease;}
+
+    .text-box:hover { transform: translateY(-8px);
+      box-shadow: 0 0 35px #00eaff, 0 0 55px #a64dff;}
+
+    .text-box h2 {color: #00ffff;
+      text-shadow: 0 0 15px #00ffff;
+      margin-bottom: 10px;
+      font-size: 1.6em;}
+
+    .text-box p {color: #ddd;
+      line-height: 1.7;
+      font-size: 1.05em;}
+
+    footer {text-align: center;
+      padding: 30px;
+      font-size: 0.9em;
+      color: #888;}
+
+    .glow-button {display: inline-block;
+      padding: 14px 30px;
+      border-radius: 30px;
+      background: linear-gradient(90deg, #00eaff, #a64dff);
+      color: #fff;
+      text-decoration: none;
+      box-shadow: 0 0 25px #00ffff;
+      transition: 0.3s;
+      font-weight: 600;}
+
+    .glow-button:hover { transform: scale(1.05);
+      box-shadow: 0 0 45px #00ffff, 0 0 60px #a64dff;}
+
+    @media (max-width: 800px) {.section {
+        flex-direction: column;}}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-card"> <img src="WhatsApp Image 2025-11-19 at 2.39.26 AM.jpeg" height="100" width="100" class="glow-logo"  alt="logo"></div>
+     <nav>
+      <nav class="glow-navbar">
+      <a href="index.html"class="nav-card"><i class="fas fa-home"></i>Home</a>
+      <a href="wonders.html"class="nav-card"><i class="fas fa-home"></i>Wonders</a>
+      <a href="science.html"class="nav-card"><i class="fas fa-home"></i>Science Dome</a>
+      <a href="space.html"class="nav-card"><i class="fas fa-home"></i>Space Exploration</a>
+      <a href="future.html" class="nav-card"><i class="fas fa-home"></i>future of space</a>
+    </nav>
+  </header>
+ <h1>🚀 The Future of Space</h1>
+  <p class="intro">
+    The future of space exploration promises to reshape humanity’s place in the universe.
+    From colonizing new worlds to harnessing cosmic energy, science is taking us beyond imagination.
+  </p>
+
+  <!-- Section 1 -->
+  <div class="section">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.XmwoP7ul1VbOGOEBjFPYPgHaEK?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mars Colony" />
+    <div class="text-box">
+      <h2>🌌 Life on Mars</h2>
+      <p>
+        Scientists are preparing for human missions to Mars by the 2030s.  
+        NASA’s Artemis program and SpaceX’s Starship aim to build sustainable habitats,  
+        using Martian soil for construction and solar power for energy.  
+        These missions will test how humans can survive and thrive on another planet.
+      </p>
+    </div>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="section">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.62ndT_bRR8zZuKSwROteYAHaEL?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Space Technology" />
+    <div class="text-box">
+      <h2>🛰 Advanced Space Technology</h2>
+      <p>
+        The future spacecraft will be powered by nuclear fusion and ion drives,  
+        allowing faster travel between planets. AI-driven robotics will build  
+        outposts and mine asteroids for rare metals. These technologies  
+        are bringing deep space within humanity’s reach.
+      </p>
+    </div>
+  </div>
+
+  <!-- Section 3 -->
+  <div class="section">
+    <img src="https://th.bing.com/th/id/R.6a631dd67e8284ab20d83c0b3fc35687?rik=DSKvII%2fz1vSudA&pid=ImgRaw&r=0" alt="Space Tourism" />
+    <div class="text-box">
+      <h2>🪐 Space Tourism & Private Missions</h2>
+      <p>
+        Companies like Blue Origin, Virgin Galactic, and SpaceX are opening  
+        space travel for civilians. Space hotels and orbital vacations may  
+        become common in the next two decades, turning the dream of space travel  
+        into an accessible reality.
+      </p>
+    </div>
+  </div>
+
+  <!-- Section 4 -->
+  <div class="section">
+    <img src="https://images.unsplash.com/photo-1454789476662-53eb23ba5907?auto=format&fit=crop&w=900&q=80" alt="Deep Space Exploration" />
+    <div class="text-box">
+      <h2>🌠 Deep Space Exploration</h2>
+      <p>
+        Telescopes like the James Webb are only the beginning. Future observatories  
+        will detect Earth-like planets and study their atmospheres for signs of life.  
+        Robotic missions to Europa and Titan will search for water-based ecosystems,  
+        while human crews may one day venture beyond our solar system.
+      </p>
+    </div>
+  </div>
+
+  <!-- Section 5 -->
+  <div class="section">
+    <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=900&q=80" alt="Galactic Energy" />
+    <div class="text-box">
+      <h2>⚡ Harnessing Cosmic Energy</h2>
+      <p>
+        The ultimate future may lie in building Dyson spheres — vast structures  
+        that capture the full energy of a star. This could provide near-infinite power  
+        to civilizations and mark the dawn of the next stage in cosmic evolution.
+      </p>
+    </div>
+  </div>
+
+  <div style="text-align:center; margin-bottom:50px;">
+    <a href="universe.html" class="glow-button">← Back to Space Exploration</a>
+  </div>
+
+  <footer>© 2025 World of Wonders | The Future of Space</footer>
+</body>
+</html>
